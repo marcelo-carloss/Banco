@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Banco.Api/Banco.Api.csproj" />
+  <Project Path="Banco.Core/Banco.Core.csproj" />
+  <Project Path="Banco.Web/Banco.Web.csproj" />
+</Solution>
